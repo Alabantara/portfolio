@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravishek Kumar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .section-divider {
+            background: linear-gradient(90deg, transparent 0%, #e2e8f0 50%, transparent 100%);
+            height: 1px;
+        }
+        .cv-btn { position: relative; overflow: hidden; }
+        .cv-btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(255,255,255,0.08);
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+        }
+        .cv-btn:hover::after { transform: translateX(0); }
+    </style>
+</head>
+
+<body class="bg-white text-gray-900 antialiased">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200">
+        <div class="max-w-5xl mx-auto px-8 py-5 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight text-gray-900">Ravishek Kumar</a>
+            <div class="hidden md:flex gap-10 text-sm font-medium text-gray-600">
+                <a href="#about"     class="hover:text-gray-900 transition-colors">About</a>
+                <a href="#projects"  class="hover:text-gray-900 transition-colors">Projects</a>
+                <a href="#education" class="hover:text-gray-900 transition-colors">Education</a>
+                <a href="#contact"   class="hover:text-gray-900 transition-colors">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="cv.pdf" target="_blank"
+                    class="cv-btn hidden md:inline-flex items-center gap-2 px-5 py-2.5 border border-gray-900 text-gray-900 text-sm font-medium hover:bg-gray-900 hover:text-white transition-colors">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                    </svg>
+                    Download CV
+                </a>
+                <a href="mailto:ravishekkendra@gmail.com"
+                    class="px-6 py-2.5 bg-gray-900 text-white text-sm font-medium hover:bg-gray-700 transition-colors">
+                    Contact
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about" class="pt-32 pb-24 px-8">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid md:grid-cols-5 gap-16 items-center">
+                <div class="md:col-span-3 space-y-8">
+                    <div class="space-y-4">
+                        <div class="text-sm font-semibold text-gray-500 uppercase tracking-wider">
+                            Computer Science, AI &amp; Systems Research
+                        </div>
+                        <h1 class="text-5xl md:text-6xl font-bold tracking-tight text-gray-900 leading-tight">
+                            Building grounded<br>
+                            <span style="background:linear-gradient(135deg,#1e293b 0%,#334155 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">
+                                intelligent systems
+                            </span>
+                        </h1>
+                    </div>
+                    <p class="text-lg text-gray-600 leading-relaxed max-w-2xl">
+                        I am <span class="font-semibold text-gray-900">Ravishek Kumar</span>, a final-year Dual Degree student
+                        at <span class="font-semibold text-gray-900">IIT Kharagpur</span> (B.Tech. Hons. in Mechanical Engineering
+                        &amp; M.Tech. in Financial Engineering; CGPA: 8.96/10) with a Minor in Computer Science &amp; Engineering
+                        and a Micro-Specialization in Artificial Intelligence and Applications. My research and engineering
+                        experience spans deep learning, NLP and information retrieval, and low-latency C++ systems &mdash;
+                        building mathematically principled models and scalable data pipelines across machine learning,
+                        retrieval architectures, and high-throughput computing.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <!-- GitHub -->
+                        <a href="https://github.com/Ravishek-Projects?tab=repositories" target="_blank"
+                            class="w-11 h-11 flex items-center justify-center border border-gray-300 text-gray-700 hover:border-gray-900 hover:text-gray-900 transition-colors" title="GitHub">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path>
+                            </svg>
+                        </a>
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/ravishek-kumar-68b328250/" target="_blank"
+                            class="w-11 h-11 flex items-center justify-center border border-gray-300 text-gray-700 hover:border-gray-900 hover:text-gray-900 transition-colors" title="LinkedIn">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+                            </svg>
+                        </a>
+                        <!-- Email -->
+                        <a href="mailto:ravishekkendra@gmail.com"
+                            class="w-11 h-11 flex items-center justify-center border border-gray-300 text-gray-700 hover:border-gray-900 hover:text-gray-900 transition-colors" title="Email">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </a>
+                        <!-- CV download -->
+                        <a href="cv.pdf" target="_blank"
+                            class="cv-btn inline-flex items-center gap-2.5 px-6 py-3 bg-gray-900 text-white text-sm font-semibold hover:bg-gray-700 transition-colors">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                            </svg>
+                            Download CV
+                        </a>
+                    </div>
+                </div>
+                <!-- Profile photo -->
+                <div class="md:col-span-2">
+                    <img src="assets/profile.jpg" alt="Ravishek Kumar"
+                        class="w-full aspect-square rounded-full object-cover shadow-xl border border-gray-200">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider max-w-5xl mx-auto"></div>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-24 px-8">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-16">
+                <div class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-3">Selected Work</div>
+                <h2 class="text-4xl font-bold text-gray-900">Projects</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- PROJECT 1: Retrieval-Augmented Q&A System for Biomedical Research Literature -->
+                <div class="group border border-gray-200 hover:border-gray-900 transition-all p-8">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">
+                        Retrieval-Augmented Q&amp;A System for Biomedical Literature
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Built a two-stage Retrieval-Augmented Generation (RAG) pipeline over more than 100,000 arXiv
+                        papers, pairing semantic chunking and dense vector indexing (FAISS with Sentence-Transformers)
+                        with an <code class="text-xs bg-gray-100 px-1 py-0.5">ms-marco-MiniLM</code> cross-encoder
+                        re-ranker prior to generation. Adding the re-ranking stage improved contextual retrieval
+                        accuracy by 73% (Recall@5: 0.760). Deployed on Streamlit Cloud with Groq
+                        (<code class="text-xs bg-gray-100 px-1 py-0.5">gpt-oss-120b</code>) enforcing inline citations,
+                        achieving a 0.8375 BERTScore F1 on ground-truth evaluation sets.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">FAISS</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">Sentence-Transformers</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">Cross-Encoder</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">RAG</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">Streamlit</span>
+                    </div>
+                    <!-- ✏️ Update with the exact repository URL if separate -->
+                    <a href="https://github.com/Ravishek-Projects?tab=repositories" target="_blank"
+                        class="inline-flex items-center text-sm font-semibold text-gray-900 transition-all">
+                        View on GitHub
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- PROJECT 2: Low-Latency Limit Order Book & Matching Engine -->
+                <div class="group border border-gray-200 hover:border-gray-900 transition-all p-8">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">
+                        Low-Latency Limit Order Book &amp; Matching Engine
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Implemented a price&ndash;time priority matching engine in C++17 featuring
+                        <em>O</em>(1) order insertion and cancellation via hash-map iterator lookups,
+                        sustaining over 3M orders/sec at 300 ns p50 latency. Replaced per-node heap allocations
+                        with a C++17 PMR pool allocator to cut insert latency by 40% and eliminate tail-latency
+                        spikes from kernel syscalls, verified across 12 GoogleTest unit tests and benchmarked on
+                        100,000 Geometric Brownian Motion simulated orders (p50/p99/p99.9).
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">C++17</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">PMR Allocator</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">GoogleTest</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">Low-Latency Systems</span>
+                    </div>
+                    <!-- ✏️ Update with the exact repository URL if separate -->
+                    <a href="https://github.com/Ravishek-Projects?tab=repositories" target="_blank"
+                        class="inline-flex items-center text-sm font-semibold text-gray-900 transition-all">
+                        View on GitHub
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- PROJECT 3: Real-Time News Sentiment & Equity Forecasting Pipeline -->
+                <div class="group border border-gray-200 hover:border-gray-900 transition-all p-8">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">
+                        Real-Time News Sentiment &amp; Equity Forecasting Pipeline
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Bachelor's Thesis (supervised by Prof. Pawan Goyal, Dept. of CSE) investigating how
+                        real-time news streams inform short-horizon equity predictions across 50 Nifty stocks.
+                        I architected an automated 30-minute scraping and DuckDB ingestion pipeline using MinHash
+                        for near-duplicate headline filtering and FlashText for fast entity tagging, extracted
+                        domain-specific embeddings via FinBERT fused with technical signals into 17-dimensional
+                        feature vectors, and trained an LSTM&ndash;Transformer ensemble with a custom directional
+                        loss function to predict overnight return direction.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">PyTorch</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">FinBERT</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">LSTM / Transformers</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">DuckDB</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">MinHash</span>
+                    </div>
+                    <a href="https://github.com/Ravishek-Projects/Sentiment-Driven-Alpha-Generation-for-Indian-Equities" target="_blank"
+                        class="inline-flex items-center text-sm font-semibold text-gray-900 transition-all">
+                        View on GitHub
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- PROJECT 4: Fidelfolio Investments — Automated Reconciliation & Reporting -->
+                <div class="group border border-gray-200 hover:border-gray-900 transition-all p-8">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">
+                        Automated Data Reconciliation &amp; Research Reporting
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        During my Quantitative Research Internship at Fidelfolio Investments (Mumbai), I built
+                        automated cross-database reconciliation and validation rules across ACE Equity and
+                        Capitaline to systematically detect schema and accounting discrepancies at scale.
+                        I also engineered an end-to-end automated publication pipeline generating research
+                        reports with programmatic charts, statistical tables, and narrative summaries, and
+                        authored two internal technical papers documenting the reconciliation framework and
+                        reproducible reporting architecture.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">Python</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">SQL</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">Data Validation</span>
+                        <span class="px-3 py-1 border border-gray-300 text-gray-700 text-xs font-medium">Pipeline Automation</span>
+                    </div>
+                    <a href="https://github.com/Ravishek-Projects/Automated-Quantitative-Research-Reporting" target="_blank"
+                        class="inline-flex items-center text-sm font-semibold text-gray-900 transition-all">
+                        View on GitHub
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider max-w-5xl mx-auto"></div>
+
+    <!-- EDUCATION -->
+    <section id="education" class="py-24 px-8">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-16">
+                <div class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-3">Academic Background</div>
+                <h2 class="text-4xl font-bold text-gray-900">Education</h2>
+            </div>
+
+            <div class="space-y-10">
+
+                <div class="border-l-2 border-gray-900 pl-8 py-2">
+                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-2 mb-2">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Indian Institute of Technology Kharagpur</h3>
+                            <div class="text-gray-600">Dual Degree &mdash; B.Tech. (Hons.) in Mechanical Eng. &amp; M.Tech. in Financial Eng.</div>
+                            <div class="text-gray-600 text-sm mt-1">
+                                Minor: Computer Science &amp; Engineering &bull; Micro-Specialization: Artificial Intelligence and Applications
+                            </div>
+                            <div class="text-gray-500 text-sm mt-1">CGPA: 8.96 / 10</div>
+                        </div>
+                        <div class="text-sm font-medium text-gray-500 whitespace-nowrap">Aug 2022 &ndash; May 2027</div>
+                    </div>
+                    <p class="text-gray-500 text-sm leading-relaxed mt-3">
+                        <strong>Computer Science &amp; AI:</strong> Algorithms I*, Programming and Data Structures*,
+                        Machine Learning, Big Data Analysis, Soft Computing, Computer Architecture.<br>
+                        <strong>Mathematics &amp; Statistics:</strong> Probability and Statistics, Linear Algebra,
+                        Advanced Calculus, Numerical and Complex Analysis, Regression and Time Series Models,
+                        Transform Calculus, Partial Differential Equations.
+                    </p>
+                </div>
+
+                <!-- Awards row -->
+                <div class="border-l-2 border-gray-300 pl-8 py-2">
+                    <h3 class="text-lg font-bold text-gray-900 mb-4">Awards &amp; Recognition</h3>
+                    <ul class="space-y-3 text-gray-600 text-sm leading-relaxed">
+                        <li class="flex gap-3">
+                            <span class="text-gray-400 mt-0.5">•</span>
+                            <span>Earned Codeforces <strong>Expert</strong> title (peak rating 1665, handle: Alabantara), ranking 594 / 24,000+ (top 2.5%) in Round 1034 (Div. 3).</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gray-400 mt-0.5">•</span>
+                            <span>Awarded the <strong>Shyamal and Sunanda Ghosh Endowment Scholarship</strong>, granted to top-performing Engineering students at IIT Kharagpur.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gray-400 mt-0.5">•</span>
+                            <span>Two-time Qualifier for <strong>Quantfest</strong> (2025, 2026), an algorithmic trading challenge partnered with Jane Street, Optiver, and IMC.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-gray-400 mt-0.5">•</span>
+                            <span>Nominated as <strong>Departmental Representative</strong> at IIT Kharagpur's Career Development Center, managing placement operations for over 900 students.</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider max-w-5xl mx-auto"></div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 px-8">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10">
+                <div class="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-3">Get in Touch</div>
+                <h2 class="text-4xl font-bold text-gray-900">Contact</h2>
+            </div>
+            <p class="text-gray-600 leading-relaxed max-w-xl mb-8">
+                I am happy to discuss research, collaborations, or opportunities.
+                The best way to reach me is by email.
+            </p>
+            <div class="flex flex-wrap gap-6 text-sm font-medium">
+                <a href="mailto:ravishekkendra@gmail.com" class="text-gray-900 hover:underline">ravishekkendra@gmail.com</a>
+                <a href="https://github.com/Ravishek-Projects?tab=repositories" target="_blank" class="text-gray-900 hover:underline">GitHub</a>
+                <a href="https://www.linkedin.com/in/ravishek-kumar-68b328250/" target="_blank" class="text-gray-900 hover:underline">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12 mt-16">
+        <div class="max-w-5xl mx-auto px-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+            <div>
+                <div class="text-xl font-bold mb-1">Ravishek Kumar</div>
+                <div class="text-gray-400 text-sm">Computer Science, AI &amp; Systems &bull; IIT Kharagpur</div>
+            </div>
+            <div class="flex gap-8 text-sm text-gray-400">
+                <a href="https://github.com/Ravishek-Projects?tab=repositories" class="hover:text-white transition-colors">GitHub</a>
+                <a href="https://www.linkedin.com/in/ravishek-kumar-68b328250/" class="hover:text-white transition-colors">LinkedIn</a>
+                <a href="mailto:ravishekkendra@gmail.com" class="hover:text-white transition-colors">Email</a>
+                <a href="cv.pdf" download class="cv-btn inline-flex items-center gap-1.5 text-gray-400 hover:text-white transition-colors">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                    </svg>
+                    CV
+                </a>
+            </div>
+        </div>
+        <div class="max-w-5xl mx-auto px-8 mt-8 pt-6 border-t border-gray-800 text-center text-xs text-gray-500">
+            &copy; 2026 Ravishek Kumar. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
